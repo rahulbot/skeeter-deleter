@@ -1,7 +1,6 @@
-on:
-  schedule:
-  - cron: '27 2 * * *'
-  workflow_dispatch:
+schedule:
+  - cron: '25 */6 * * *'
+workflow_dispatch:
   
 jobs:
   sync-rss:
