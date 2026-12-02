@@ -1,6 +1,6 @@
 on:
   schedule:
-  - cron: '25 */6 * * *'
+  - cron: '26 */12 * * *'
   workflow_dispatch:
   
 jobs:
